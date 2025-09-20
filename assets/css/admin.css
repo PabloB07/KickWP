@@ -1,0 +1,500 @@
+/* KickWP Admin Styles */
+
+.kickwp-channels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.kickwp-channel-card {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.kickwp-channel-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.kickwp-channel-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.kickwp-channel-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #666;
+}
+
+.kickwp-channel-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.kickwp-channel-slug {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+}
+
+.kickwp-own-channel {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-top: 5px;
+    display: inline-block;
+}
+
+.kickwp-channel-description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.kickwp-stream-info {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.kickwp-stream-status {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.kickwp-status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.kickwp-status-live {
+    background: #28a745;
+    animation: pulse 2s infinite;
+}
+
+.kickwp-status-offline {
+    background: #6c757d;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.kickwp-viewer-count {
+    font-size: 12px;
+    color: #666;
+    margin-left: auto;
+}
+
+.kickwp-channel-thumbnail {
+    width: 100%;
+    height: 150px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f0f0;
+}
+
+.kickwp-channel-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.kickwp-channel-thumbnail:hover img {
+    transform: scale(1.05);
+}
+
+.kickwp-no-image {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.kickwp-channel-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.kickwp-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.kickwp-btn-primary {
+    background: #007cba;
+    color: white;
+}
+
+.kickwp-btn-primary:hover {
+    background: #005a87;
+}
+
+.kickwp-btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.kickwp-btn-secondary:hover {
+    background: #545b62;
+}
+
+.kickwp-btn-success {
+    background: #28a745;
+    color: white;
+}
+
+.kickwp-btn-success:hover {
+    background: #1e7e34;
+}
+
+.kickwp-btn-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.kickwp-btn-danger:hover {
+    background: #c82333;
+}
+
+.kickwp-oauth-status {
+    margin: 20px 0;
+}
+
+.kickwp-oauth-status .notice {
+    margin: 0;
+}
+
+.kickwp-controls {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.kickwp-controls.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.kickwp-view-options {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.kickwp-view-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.kickwp-view-options input[type="checkbox"] {
+    margin: 0;
+}
+
+.kickwp-search-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.kickwp-search-input {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.kickwp-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+.kickwp-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 20px 0;
+    border: 1px solid #f5c6cb;
+}
+
+.kickwp-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 20px 0;
+    border: 1px solid #c3e6cb;
+}
+
+.kickwp-modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.kickwp-modal-content {
+    background: white;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.kickwp-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.kickwp-modal-title {
+    margin: 0;
+    font-size: 18px;
+}
+
+.kickwp-close {
+    font-size: 24px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: #666;
+}
+
+.kickwp-form-group {
+    margin-bottom: 15px;
+}
+
+.kickwp-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.kickwp-form-group input,
+.kickwp-form-group select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.kickwp-tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.kickwp-tag {
+    background: #e9ecef;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.kickwp-tag-remove {
+    cursor: pointer;
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.kickwp-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .kickwp-channels-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kickwp-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .kickwp-search-container {
+        width: 100%;
+    }
+
+    .kickwp-search-input {
+        flex: 1;
+    }
+}
+
+/* Frontend styles for shortcodes */
+.kickwp-channel-widget {
+    max-width: 400px;
+    margin: 20px auto;
+    border: 1px solid #e1e1e1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #fff;
+}
+
+.kickwp-channel-widget:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.kickwp-channel-widget .kickwp-channel-thumbnail {
+    height: 200px;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.kickwp-channel-widget .kickwp-channel-info {
+    padding: 20px;
+}
+
+.kickwp-channel-widget .kickwp-channel-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+}
+
+.kickwp-channel-widget .kickwp-channel-info p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.kickwp-channel-widget .kickwp-viewer-count {
+    color: #28a745;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.kickwp-channel-widget .kickwp-watch-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.kickwp-channel-widget .kickwp-watch-button:hover {
+    background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive design for shortcodes */
+@media (max-width: 480px) {
+    .kickwp-channel-widget {
+        margin: 15px;
+    }
+
+    .kickwp-channel-widget .kickwp-channel-thumbnail {
+        height: 150px;
+    }
+
+    .kickwp-channel-widget .kickwp-channel-info {
+        padding: 15px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .kickwp-channel-card {
+        background: #2c2c2c;
+        border-color: #404040;
+        color: #e0e0e0;
+    }
+
+    .kickwp-stream-info {
+        background: #404040;
+    }
+
+    .kickwp-controls {
+        background: #2c2c2c;
+        border-color: #404040;
+    }
+
+    .kickwp-channel-widget {
+        background: #2c2c2c;
+        border-color: #404040;
+    }
+
+    .kickwp-channel-widget .kickwp-channel-info h3 {
+        color: #e0e0e0;
+    }
+
+    .kickwp-channel-widget .kickwp-channel-info p {
+        color: #b0b0b0;
+    }
+}
